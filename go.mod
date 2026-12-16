@@ -18,18 +18,18 @@ require (
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/goleak v1.3.0
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 	golang.org/x/oauth2 v0.37.0
 	golang.org/x/term v0.48.0
 	golang.org/x/time v0.16.0
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
-	k8s.io/api v0.0.0-20261216214329-b72508afbf07
-	k8s.io/apimachinery v0.0.0-20261216213841-4fdb61f4a63e
+	k8s.io/api v0.0.0-20261216214330-6083cde4d8b9
+	k8s.io/apimachinery v0.0.0-20261216213845-79e0e1c7dde8
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/ktesting v0.0.0-20261208210535-21e02e0a3484
+	k8s.io/ktesting v0.0.0-20261216213340-9f8bc4d86984
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
-	k8s.io/streaming v0.0.0-20261208210738-f1f21cd49291
+	k8s.io/streaming v0.0.0-20261216213504-7654555488d6
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730
 	sigs.k8s.io/randfill v1.0.0
