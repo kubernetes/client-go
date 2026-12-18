@@ -24,8 +24,8 @@ require (
 	golang.org/x/time v0.16.0
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
-	k8s.io/api v0.0.0-20261217014301-af44b6c1cbfe
-	k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06
+	k8s.io/api v0.0.0-20261217214312-1677a6978b69
+	k8s.io/apimachinery v0.0.0-20261217162406-2f186e6d462f
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/ktesting v0.0.0-20261216213341-1a4b463dc2cc
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603

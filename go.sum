@@ -77,10 +77,10 @@ gopkg.in/evanphx/json-patch.v4 v4.13.0 h1:czT3CmqEaQ1aanPc5SdlgQrrEIb8w/wwCvWWnf
 gopkg.in/evanphx/json-patch.v4 v4.13.0/go.mod h1:p8EYWUEYMpynmqDbY58zCKCFZw8pRWMG4EsWvDvM72M=
 gopkg.in/inf.v0 v0.9.1 h1:73M5CoZyi3ZLMOyDlQh031Cx6N9NDJ2Vvfl76EDAgDc=
 gopkg.in/inf.v0 v0.9.1/go.mod h1:cWUDdTG/fYaXco+Dcufb5Vnc6Gp2YChqWtbxRZE0mXw=
-k8s.io/api v0.0.0-20261217014301-af44b6c1cbfe h1:tC+iivNEdF1pE9Y+uVC4DQyOXPDVSXVXrtH7bAx8DrY=
-k8s.io/api v0.0.0-20261217014301-af44b6c1cbfe/go.mod h1:9dTsYvZ45VeakfQOkSfYRuses8sAVPsGZal0ZAPZXXs=
-k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06 h1:kl7nh51DaKhQyJDNOt1ZuAD5a1DgA0mQhRk0B+sAx8o=
-k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06/go.mod h1:uVZR0dU4/Pa+vxC4Do0h2uZPOmpVa8CiSdHm+rUvnGc=
+k8s.io/api v0.0.0-20261217214312-1677a6978b69 h1:txL+eQBPlq5RCBAJC5MJaVaIE5xsk+BlOJBCdu9oI6A=
+k8s.io/api v0.0.0-20261217214312-1677a6978b69/go.mod h1:Enf8ftazkLZudvTSPMsTVR04CPv3v4ffDEVFzay1h4k=
+k8s.io/apimachinery v0.0.0-20261217162406-2f186e6d462f h1:Kd38JE2be9M/araqWWySW06VlaG2RD5rKuRgP2rSz9E=
+k8s.io/apimachinery v0.0.0-20261217162406-2f186e6d462f/go.mod h1:uVZR0dU4/Pa+vxC4Do0h2uZPOmpVa8CiSdHm+rUvnGc=
 k8s.io/klog/v2 v2.140.0 h1:Tf+J3AH7xnUzZyVVXhTgGhEKnFqye14aadWv7bzXdzc=
 k8s.io/klog/v2 v2.140.0/go.mod h1:o+/RWfJ6PwpnFn7OyAG3QnO47BFsymfEfrz6XyYSSp0=
 k8s.io/ktesting v0.0.0-20261216213341-1a4b463dc2cc h1:vzJOd7xWyT8YSjMAYxu1ieVwJh50X2BDKn2PlNHCxr0=
